@@ -137,7 +137,7 @@ class CableManager:
             "module-loopback",
             f"source={CABLE_SINK}.monitor",
             f"sink={MIX_SINK}",
-            "latency_msec=1",
+            "latency_msec=40",
             "source_dont_move=true",
             "sink_dont_move=true",
             'sink_input_properties=media.name="Bloop Cable"',
