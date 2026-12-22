@@ -83,6 +83,7 @@ class SettingsDialog(QDialog):
         self.voice.toggled.connect(lambda v: self.controller.update_settings(send_to_voice=v))
         self.overlap = QComboBox()
         self.overlap.addItem("Overlap (stack sounds)", "overlap")
+        self.overlap.addItem("Once (ignore if that clip is playing)", "once")
         self.overlap.addItem("Replace (stop others first)", "replace")
         self.overlap.addItem("Toggle (press again to stop)", "toggle")
         self.overlap.currentIndexChanged.connect(

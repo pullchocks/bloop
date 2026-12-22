@@ -172,6 +172,8 @@ class Player(QObject):
         if self.overlap == "toggle" and self.is_playing(sound.id) and not preview:
             self.stop_sound(sound.id)
             return True
+        if self.overlap == "once" and self.is_playing(sound.id):
+            return True
         if self.overlap == "replace" and not preview:
             self.stop_all()
 
